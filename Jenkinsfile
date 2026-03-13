@@ -9,7 +9,7 @@ pipeline {
     }
 
     environment{
-        registry = 'thongle37/fullstackdatascience'
+        registry = 'thongle37/fullstackdatascience:tagname'
         registryCredential = 'dockerhub'      
     }
 
