@@ -9,7 +9,7 @@ pipeline {
     }
 
     environment{
-        registry = 'quandvrobusto/house-price-prediction-api'
+        registry = 'thongle37/fullstackdatascience'
         registryCredential = 'dockerhub'      
     }
 
